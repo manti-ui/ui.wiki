@@ -1,5 +1,3 @@
-# Repository documentation
-
 Use the public [documentation site](https://manti.design) when building an app
 with Mantı UI. The files in this folder describe the repository and its stable
 design contracts.
