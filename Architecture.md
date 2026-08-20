@@ -1,5 +1,3 @@
-# Architecture
-
 Mantı UI separates design, styling, behavior, and rendering.
 
 ## Packages
